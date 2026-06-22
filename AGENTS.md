@@ -22,6 +22,11 @@ The root `AGENTS.md` and `SKILLS.md` files must remain universally applicable to
 - IF implementing caching: READ `.skills/workflows/caching.md`
 - IF updating data models: READ `.skills/models/structure.md`
 
+## Index
+
+- IF working with Git rules, branching, or pull requests: READ `.agents/git/workflows.md`
+- IF writing commit messages: READ `.agents/git/commits.md`
+
 ## Suggesting New Content
 
 While working, if you discover a useful idea, rule, or skill that could improve `AGENTS.md` or `SKILLS.md`, do not apply the changes immediately. Instead, upon finishing your current task, suggest the new additions to the user and allow them to decide whether to integrate them.
