@@ -13,6 +13,7 @@ The root `AGENTS.md` and `SKILLS.md` files must remain universally applicable to
 **Indexing Rules:**
 - All references and indexing for files within the `.agents/` and `.skills/` directories MUST be written as bullet points directly within this `AGENTS.md` file. 
 - Do not use or create central index files (such as `README.md`) inside the `.agents/` or `.skills/` directories.
+- All indexes must be written within this `AGENTS.md` file.
 
 **Examples of Direct Indexing:**
 - IF working with credentials: READ `.agents/rules/credential.md`
