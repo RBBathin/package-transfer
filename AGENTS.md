@@ -28,6 +28,7 @@ The root `AGENTS.md` and `SKILLS.md` files must remain universally applicable to
 
 - IF working with Git rules, branching, or pull requests: READ `.agents/git/workflows.md`
 - IF writing commit messages: READ `.agents/git/commits.md`
+- IF continuing the Wally manifest work: READ `.agents/memory/tasks/wally-manifest.md`
 
 ## Suggesting New Content
 
